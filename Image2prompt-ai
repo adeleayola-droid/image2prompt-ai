@@ -1,0 +1,7 @@
+# In your computer terminal
+git init
+git remote add origin https://github.com/YOUR_USERNAME/image2prompt.git
+git add index.html
+git commit -m "Add landing page"
+git branch -M main
+git push -u origin main
